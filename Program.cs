@@ -1,7 +1,7 @@
 ﻿using System.Runtime.Intrinsics.Arm;
 using tabuleiro;
 
-namespace xadrez_console
+namespace projeto_xadrez
 {
     class Program
     {
@@ -9,6 +9,8 @@ namespace xadrez_console
         {
             Tabuleiro tab = new Tabuleiro(8,8);
 
+            Tela.imprimirTabuleiro(tab);
+            
             Console.ReadLine();
         }
     }
